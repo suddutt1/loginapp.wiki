@@ -2,7 +2,8 @@
 * Navigate to the application root directory where package.json is present.
 *. Run the following command in sequence
 ```sh
-	npm install protractor --save-dev
+	npm install protractor  -g
+        npm install webdriver-manager -g
 	npm install jasmine-console-reporter --save-dev
 	webdriver-manager update
 ```
